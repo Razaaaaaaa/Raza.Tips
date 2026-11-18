@@ -22,11 +22,9 @@ Les logiciels modernes proposent parfois des centaines de raccourcis. Microsoft 
 
   Les raccourcis clavier sont finalement peu utilisés, non pas parce qu’ils sont inefficaces, mais parce que les interfaces n’incitent pas suffisamment les utilisateurs à les apprendre. On peut prendre l’exemple des navigateurs : presque tout le monde est aujourd’hui un utilisateur expérimenté d’un navigateur, parfois après des années d’utilisation quotidienne. Pourtant, peu de personnes utilisent des raccourcis pour changer d’onglet, même lorsqu’ils permettent de gagner du temps.
 
-  La raison est simple : l’utilisateur lambda n’a généralement ni le temps ni l’envie d’apprendre une longue liste de combinaisons de touches pour des actions qu’il peut déjà effectuer facilement avec la souris. Et c’est parfaitement normal. Ce phénomène ne concerne d’ailleurs pas uniquement les navigateurs : on le retrouve dans les logiciels de bureautique, les outils professionnels, les systèmes d’exploitation et, plus généralement, dans la plupart des interfaces graphiques.
+  La raison est simple : l’utilisateur lambda n’a généralement ni le temps ni l’envie d’apprendre une longue liste de combinaisons de touches pour des actions qu’il peut déjà effectuer facilement avec la souris. Et c’est parfaitement normal. 
 
-  L’interface graphique permet précisément de ne pas avoir à mémoriser ces commandes. L’utilisateur peut reconnaître une action dans un menu ou sur un bouton plutôt que de devoir se rappeler la combinaison de touches correspondante. Le raccourci clavier devient alors une optimisation destinée aux utilisateurs qui souhaitent investir du temps dans l’apprentissage de leur outil.
-
-  Des solutions tentent de résoudre ce problème notamment : 
+Des solutions tentent de résoudre ce problème en vous affichant le raccourci clavier dès que vous l'oubliez (développant ainsi vos réflexes), notamment :
   - Le plugin [Key Promoter X](https://github.com/halirutan/IntelliJ-Key-Promoter-X) pour JetBrains
   - Le plugin [Key Promoter](https://github.com/donebd/vscode-keypromoter) pour VSCode 
   - Le plugin [Key Promoter](https://community.obsidian.md/plugins/key-promoter) pour Obsidian
@@ -47,17 +45,14 @@ Les logiciels modernes proposent parfois des centaines de raccourcis. Microsoft 
   </div>
 </div>
 
-### 2. La souris pour découvrir, le clavier pour automatiser
 
-Lorsqu’un utilisateur découvre une nouvelle fonctionnalité ou une nouvelle application, il est essentiel qu’il commence par utiliser l’interface graphique. Il doit d’abord comprendre où se trouve la fonctionnalité et comment elle fonctionne avant de chercher à l’optimiser avec un raccourci clavier. Le raccourci doit ensuite devenir un automatisme, et non une action à laquelle l’utilisateur doit constamment réfléchir. C’est un peu comme apprendre à marcher : au début, l’enfant réfléchit à chaque mouvement, puis, avec la répétition, le geste devient naturel et inconscient.
-
-### 3. Prioriser plutôt que tout mémoriser
+### 2. Prioriser plutôt que tout mémoriser
 
 Lorsqu’on utilise un logiciel, on n’exploite généralement qu’une partie de ses fonctionnalités. Certaines sont utilisées très fréquemment, tandis que d’autres le sont beaucoup moins.
 
 C’est à partir de ce constat qu’il est pertinent de prioriser la mémorisation de certains raccourcis plutôt que d’autres, en fonction de leur fréquence d’utilisation et de leur importance dans les usages quotidiens.
 
-### 4. S'entrainer spécifiquement sur des logiciels grâce a des plateformes (Photoshop, VS Code, Excel etc)
+### 3. S'entrainer spécifiquement sur des logiciels grâce a des plateformes (Photoshop, VS Code, Excel etc)
 
   Un raccourci clavier devient réellement utile lorsqu’il se transforme en automatisme. Pour y parvenir, rien ne vaut la pratique régulière, directement dans les logiciels que vous utilisez au quotidien.
 
@@ -76,7 +71,7 @@ C’est à partir de ce constat qu’il est pertinent de prioriser la mémorisat
   </div>
 </div>
 
-### 5. Apprendre les raccourcis claviers communs 
+### 4. Apprendre les raccourcis claviers communs 
 
   Avec le temps, certains raccourcis clavier sont devenus des standards que l’on retrouve dans la plupart des logiciels : Ctrl/⌘ + S pour enregistrer, Ctrl/⌘ + C pour copier, Ctrl/⌘ + V pour coller, etc.
 

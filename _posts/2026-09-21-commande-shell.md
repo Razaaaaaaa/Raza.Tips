@@ -17,7 +17,7 @@ En 1971, le premier shell nommé Unix Thompson shell a été introduit par Ken T
 
 Aujourd’hui, la plupart des systèmes disposent d’un shell et, avec l’essor de l’open source, les outils comme les ressources ne manquent pas. Mais avons-nous adopter les bonnes habitudes ? 
 
-Ces astuces reposent sur l’idée qu’utiliser un shell efficacement, c’est avant tout savoir construire ses commandes avec fluidité, tout en comprenant ce que l’on fait. Pour cela, il est essentiel de savoir identifier (ou de trouver) le nom de la commande à utiliser, ainsi que les options et les arguments nécessaires pour réaliser l'action souhaitée.
+Ces astuces reposent sur l’idée qu’utiliser un shell efficacement, c’est avant tout savoir construire ses commandes avec fluidité, tout en comprenant ce que l’on fait. Pour cela, il est essentiel de savoir identifier (ou de trouver) de manière efficace le nom de la commande à utiliser, ainsi que les options et les arguments nécessaires pour réaliser l'action souhaitée.
 
 #### LÉGENDE
 
@@ -28,9 +28,7 @@ Pour vous repérer parmi les différentes astuces, voici une légende qui indiqu
 - <span class="text-warning">En orange, ce qui est partiellement connu. (Ex : savoir que dans la commande `kubectl` il y a `kube`)</span>
 - <span class="text-danger">En rouge, ce qui est ignoré (Ex : ignorer complètement une commande) </span>
 
-Ces états peuvent être sur n'importe quelle élément d'une commande ( commande, option ou argument)
-
-Pour bien tirer partie de ces astuces, il faut être capable d'utiliser plusieurs astuces en fonction de votre contexte. 
+Ces états peuvent de porter sur n'importe quelle élément d'une commande ( commande, option ou argument)
 
 ## Mes astuces 
 
@@ -73,7 +71,7 @@ Plusieurs outils interactifs existent pour simplifier d'autres beaucoup plus com
 - `man` permet d'accéder a la documentation complète d'une commande, syscall, fichiers spéciaux format de fichier directement depuis votre shell.
 - `whatis` permet d'obtenir seulement la courte description d'une commande donnée
 
-La plupart des commandes possède aussi une option `--help` afin d'explorer les arguments et le son fonctionnement.
+La plupart des commandes possède aussi une option `--help` afin d'explorer les arguments et le fonctionnement.
 
 ### 4. Retrouver les commandes oubliés
 
@@ -109,4 +107,4 @@ Si il y a des commandes que vous faites tout le temps vous pouvez crée des alia
 ## Références 
 
 1. [Thompson shell](https://en.wikipedia.org/wiki/Thompson_shell)
-2. [Projet similaire a tldr-page](https://github.com/tldr-pages/tldr#how-do-i-use-it)
+2. [Projet similaire a tldr-page](https://github.com/tldr-pages/tldr#similar-projects)
