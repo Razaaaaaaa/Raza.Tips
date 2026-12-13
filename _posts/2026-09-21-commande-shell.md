@@ -19,22 +19,9 @@ Aujourd’hui, la plupart des systèmes disposent d’un shell et, avec l’esso
 
 Ces astuces reposent sur l’idée qu’utiliser un shell efficacement, c’est avant tout savoir construire ses commandes avec fluidité, tout en comprenant ce que l’on fait. Pour cela, il est essentiel de savoir identifier (ou de trouver) de manière efficace le nom de la commande à utiliser, ainsi que les options et les arguments nécessaires pour réaliser l'action souhaitée.
 
-#### LÉGENDE
-
-Pour vous repérer parmi les différentes astuces, voici une légende qui indique les prérequis nécessaires. Elle vous aidera à développer les bons réflexes selon les situations.
-
-<span class="text-success">[COMMANDE]</span> <span class="text-warning">[OPTION]</span> <span class="text-danger">[ARGUMENT]</span>
-- <span class="text-success">En vert, ce qui est su (Ex : savoir que la commande est rm)</span>
-- <span class="text-warning">En orange, ce qui est partiellement connu. (Ex : savoir que dans la commande `kubectl` il y a `kube`)</span>
-- <span class="text-danger">En rouge, ce qui est ignoré (Ex : ignorer complètement une commande) </span>
-
-Ces états peuvent de porter sur n'importe quelle élément d'une commande ( commande, option ou argument)
-
 ## Mes astuces 
 
 ### 1. Exploiter les cheatsheets des commandes récurrente
-
-<span class="text-success">[COMMANDE]</span> <span class="text-danger">[OPTION] [ARGUMENT]</span>
 
 
 Un excellent outil pour découvrir rapidement les usages courants d'une commande est [tldr](https://github.com/tldr-pages/tldr). Il fournit, en quelques secondes, des exemples concrets et directement réutilisables, sans avoir à parcourir de longues pages de documentation. 
@@ -66,8 +53,6 @@ Plusieurs outils interactifs existent pour simplifier d'autres beaucoup plus com
 
 ### 3. Exploiter le manuel pour comprendre en profondeur le fonctionnement de vos commandes 
 
-<span class="text-success">[COMMANDE]</span> <span class="text-danger">[OPTION] [ARGUMENT]</span>
-
 - `man` permet d'accéder a la documentation complète d'une commande, syscall, fichiers spéciaux format de fichier directement depuis votre shell.
 - `whatis` permet d'obtenir seulement la courte description d'une commande donnée
 
@@ -75,19 +60,13 @@ La plupart des commandes possède aussi une option `--help` afin d'explorer les 
 
 ### 4. Retrouver les commandes oubliés
 
-<span class="text-danger">[COMMANDE]</span> <span class="text-success">[OPTION] [ARGUMENT]</span>
-
 La commande `apropos` permet de retrouver une commande oubliée avec les courtes descriptions fournies par leur manuel. Un exemple immédiat serait le mot clé "manuel" pour trouver la commande `man`.
 
 ### 5. Outil d'auto complétion et proposition de correction 
 
-<span class="text-warning">[COMMANDE] [OPTION] [ARGUMENT]</span>
-
 Avec zsh, vous pouvez installer des thèmes et extensions. L'une d'entre elle est [zsh-autosuggestion](https://github.com/zsh-users/zsh-autosuggestions) qui vous affiche des suggestions et informations sur la commande que vous êtes en train d'écrire tel que vous proposer une commande déjà écrite ou des explications sur les arguments possible pour une commande donnée.
 
 ### 6. Exploiter l'historique 
-
-<span class="text-danger">[COMMANDE] [OPTION] [ARGUMENT]</span>
 
 Si vous voulez faire une commande que vous avez déjà faites vous pouvez utiliser `CTRL + R` et utiliser les flèches pour sélectionner la commande. 
 La commande `history` permet aussi d'explorer l'historique des commandes exécutées
