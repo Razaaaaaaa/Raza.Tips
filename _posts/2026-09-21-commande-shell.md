@@ -13,22 +13,32 @@ Vous venez de télécharger une archive compressée depuis votre terminal et vou
 
 [Pas le temps ? Passez directement aux astuces](#mes-astuces) 
 
-En 1971, le premier shell nommé Unix Thompson shell a été introduit par Ken Thompson<sup>[1](#références)</sup>. A cette période il n'y avait pas internet et la seule manière d'accéder a la documentation était depuis un manuel imprimé. L'année d'après apparait l'utilitaire man avec la version 2 d'Unix
+En 1971, Ken Thompson introduit le premier shell Unix, le Thompson shell.<sup><a href="#références">1</a></sup> À cette époque, Internet n'existe pas encore et la documentation est principalement consultée à partir de manuels imprimés. Dès 1971, avec la première version d'Unix, apparaît également l'utilitaire man, qui permet d'accéder à la documentation directement depuis le terminal.
 
-Aujourd’hui, la plupart des systèmes disposent d’un shell et, avec l’essor de l’open source, les outils comme les ressources ne manquent pas. Mais avons-nous adopter les bonnes habitudes ? 
+Aujourd'hui, la plupart des systèmes disposent d'un shell et, avec l'essor de l'open source, les outils et les ressources disponibles ne manquent pas.
 
-Ces astuces reposent sur l’idée qu’utiliser un shell efficacement, c’est avant tout savoir construire ses commandes avec fluidité, tout en comprenant ce que l’on fait.
+Mais avons-nous réellement adopté les bonnes habitudes pour en tirer pleinement parti ?
 
+Utiliser efficacement un shell ne consiste pas simplement à mémoriser des dizaines de commandes. C'est avant tout savoir retrouver les bonnes informations, construire ses commandes avec fluidité et comprendre ce que l'on exécute.
+
+Voici quelques astuces et outils qui peuvent vous aider à gagner du temps au quotidien.
 ## Mes astuces 
 
 ### 1. Exploiter les cheatsheets
 
 
-Un excellent outil pour découvrir rapidement les usages courants d'une commande est [tldr](https://github.com/tldr-pages/tldr). Il fournit, en quelques secondes, des exemples concrets et directement réutilisables sans avoir à parcourir de longues pages de documentation. 
+Inutile de parcourir une documentation complète chaque fois que vous avez oublié une option ou la syntaxe d'une commande.
 
-Pour mettre en pratique cette astuce [téléchargez l'outil](https://github.com/tldr-pages/tldr#how-do-i-use-it) et essayez de lancer `tldr tar`.
+Un excellent outil pour retrouver rapidement les usages courants d'une commande est tldr. Il propose des exemples concrets et directement réutilisables, sans avoir à parcourir de longues pages de documentation.
 
-Des outils similaires existent tel que cheat.sh, devhints, eg etc<sup>[2](#références)</sup>. 
+Pour mettre cette astuce en pratique, installez l'outil, puis essayez :
+
+```sh
+tldr tar
+```
+Vous obtiendrez une sélection d'exemples illustrant les utilisations les plus courantes de tar.
+
+D'autres outils reposent sur le même principe, comme cheat.sh, Devhints ou encore eg.<sup>[2](#références)</sup>. 
 
 <div class="container">
   <div class="row justify-content-center align-items-start g-4 p-3">
@@ -74,8 +84,13 @@ Des outils similaires existent tel que cheat.sh, devhints, eg etc<sup>[2](#réf�
 
 ### 2. Outils interactifs
 
-Plusieurs outils interactifs existent pour simplifier d'autres beaucoup plus complexes tels que [lazydocker](https://github.com/jesseduffield/lazydocker), [lazygit](https://github.com/jesseduffield/lazygit), [btop](https://github.com/aristocratos/btop), [k9s](https://github.com/derailed/k9s) etc...
 
+Pour les outils relativement complexes comme Docker, Kubernetes ou Git, il existe des projets qui proposent des interfaces interactives directement dans le terminal. Ces interfaces permettent de simplifier certaines opérations en offrant une approche plus visuelle et intuitive, sans avoir à mémoriser toutes les commandes et leurs options.
+
+C'est notamment le cas de :
+- lazydocker : pour gérer ses conteneurs et environnements Docker.
+- lazygit : pour manipuler ses dépôts Git.
+- k9s : pour explorer et administrer des clusters Kubernetes.
 
 <div class="container">
   <div class="row justify-content-center align-items-start g-4 p-3">
@@ -122,17 +137,34 @@ Plusieurs outils interactifs existent pour simplifier d'autres beaucoup plus com
 
 ### 3. Exploiter le manuel pour comprendre en profondeur le fonctionnement de vos commandes 
 
-- `man` permet d'accéder a la documentation complète d'une commande, syscall, fichiers spéciaux format de fichier directement depuis votre shell.
-- `whatis` permet d'obtenir seulement la courte description d'une commande donnée
+Les cheatsheets sont pratiques pour retrouver rapidement une syntaxe, mais elles ne remplacent pas une documentation complète.
 
-La plupart des commandes possède aussi une option `--help` afin d'explorer les arguments et le fonctionnement.
+Lorsque vous souhaitez comprendre précisément le fonctionnement d'une commande, plusieurs outils sont à votre disposition :
+
+`man` : permet d'accéder à la documentation détaillée d'une commande, d'un appel système, d'un fichier de configuration ou encore d'un format de fichier.
+`whatis` : affiche une courte description d'une commande à partir de son entrée dans les pages de manuel.
+
+`--help` : de nombreuses commandes proposent cette option pour afficher rapidement leur syntaxe et leurs principaux arguments.
+
+Quelques exemples :
+```sh
+man tar
+whatis tar
+tar --help
+```
+Un conseil : prenez l'habitude de consulter le manuel lorsque vous découvrez une nouvelle commande. Vous comprendrez mieux son fonctionnement et éviterez certaines erreurs liées à une mauvaise utilisation de ses options.
 
 
 ### 4. Utiliser les raccourcis-clavier
 
-Il existe de nombreux raccourcis clavier pour aller plus vite. Ils sont disponible [ici](https://fr.linux-terminal.com/?p=5176)
 
-En voici quelques-uns :
+Le terminal possède de nombreux raccourcis clavier qui permettent de manipuler une ligne de commande sans avoir à constamment utiliser la souris ou les flèches directionnelles.
+
+La plupart de ces raccourcis sont fournis par GNU Readline et sont notamment disponibles dans Bash. Zsh propose également une grande partie de ces fonctionnalités.
+
+Vous trouverez une liste plus complète [ici](https://fr.linux-terminal.com/?p=5176)
+
+En voici quelques-uns particulièrement utiles :
 
 <div class="d-flex flex-wrap justify-content-between">
 
@@ -170,7 +202,7 @@ En voici quelques-uns :
 
 ### 5. Retrouver les commandes oubliés
 
-La commande `apropos` permet de retrouver une commande oubliée avec les courtes descriptions fournies par leur manuel. Un exemple immédiat serait le mot clé "manuel" pour trouver la commande `man`.
+Vous connaissez le rôle d'une commande, mais avez oublié son nom ? `apropos` permet de rechercher un mot-clé dans les descriptions des pages de manuel et d'afficher les commandes correspondantes.
 
 <div class="container">
   <div class="row justify-content-center align-items-start g-4 p-3">
@@ -190,11 +222,15 @@ La commande `apropos` permet de retrouver une commande oubliée avec les courtes
 
 ### 6. Outil d'auto complétion et proposition de correction 
 
-Avec zsh, vous pouvez installer des thèmes et extensions. L'une d'entre elle est [zsh-autosuggestion](https://github.com/zsh-users/zsh-autosuggestions) qui vous affiche des suggestions et informations sur la commande que vous êtes en train d'écrire tel que vous proposer une commande déjà écrite ou des explications sur les arguments possible pour une commande donnée.
+Vous utilisez Bash ou Zsh au quotidien ? Il existe de nombreuses extensions permettant d'améliorer considérablement votre expérience dans le terminal.
 
+Avec Zsh, par exemple, vous pouvez installer zsh-autosuggestions.
 
-Il existe de nombreuses autres extensions qui peuvent vous faciliter la vie. N'hésistez a a y jeter un coup d'oeil  
+Cette extension affiche des suggestions directement pendant que vous saisissez une commande, en s'appuyant notamment sur votre historique. Vous pouvez ainsi retrouver et réutiliser facilement des commandes déjà exécutées.
 
+D'autres extensions permettent d'améliorer l'autocomplétion, de mettre en évidence les erreurs de syntaxe ou encore de proposer des corrections.
+
+N'hésitez pas à explorer les extensions disponibles : quelques ajouts bien choisis peuvent transformer votre expérience du terminal
 
 <div class="container">
   <div class="row justify-content-center g-4 p-3">
@@ -221,7 +257,26 @@ La commande `history` permet aussi d'explorer l'historique des commandes exécut
 
 ### 8. Les alias 
 
-Si il y a des commandes que vous faites tout le temps vous pouvez crée des alias. Exemple avec kubectl : alias k="kubectl" 
+Vous utilisez régulièrement les mêmes commandes ? Pourquoi ne pas leur attribuer un raccourci ?
+
+Les alias permettent de créer des alternatives plus courtes à des commandes existantes.
+
+Par exemple, si vous utilisez souvent Kubernetes, vous pouvez remplacer kubectl par k :
+
+```
+alias k="kubectl"
+```
+
+Vous pourrez ensuite utiliser :
+```sh
+k get pods
+k get services
+k describe pod mon-pod
+```
+
+Les alias sont particulièrement utiles pour les commandes longues ou répétitives.
+
+Pour les conserver entre les sessions, ajoutez-les dans le fichier de configuration de votre shell, par exemple ~/.bashrc pour Bash ou ~/.zshrc pour Zsh.
 
 
 
