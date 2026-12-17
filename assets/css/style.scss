@@ -18,7 +18,7 @@
   --bs-link-color: #fff;
   --bs-link-hover-color: #c9c3d6;
 
-  --bs-border-color: ##171421;
+  --bs-border-color: #ffffff;
 }
 
 
@@ -37,6 +37,13 @@ body {
   font-family: "Terminus", monospace;
   line-height: 1.2;
    
+}
+td, th {
+  padding:10px;
+}
+
+table {
+  margin: 10px; 
 }
 
 fieldset, legend {
