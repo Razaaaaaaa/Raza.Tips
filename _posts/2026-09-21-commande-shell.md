@@ -246,12 +246,11 @@ N'hésitez pas à explorer les extensions disponibles : quelques ajouts bien cho
       </div>
     </div>
   </div>
-</div>
+</div> 
 
 ### 7. Exploiter l'historique 
 
-Si vous voulez faire une commande que vous avez déjà faites vous pouvez utiliser `CTRL + R` et utiliser les flèches pour sélectionner la commande. 
-La commande `history` permet aussi d'explorer l'historique des commandes exécutées
+Pour retrouver une commande déjà exécutée, utilisez `CTRL + R` pour rechercher dans l'historique du terminal. La commande `history` permet également d'afficher la liste des commandes précédentes
 
 
 
